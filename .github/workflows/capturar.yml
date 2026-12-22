@@ -1,0 +1,58 @@
+name: Capturar BIKI
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "2-59/5 * * * *"   # cada 5 min; GitHub puede retrasarlo
+
+permissions:
+  contents: write
+
+concurrency:
+  group: capturar-biki
+  cancel-in-progress: false
+
+jobs:
+  capturar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # Solo descarga lo necesario, no todo el archivo histórico
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/
+            /data/historico.csv
+            /data/archivo/indice.txt
+
+      - name: Capturar y subir
+        run: |
+          set -euo pipefail
+          git config user.name "biki-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          for intento in 1 2 3; do
+            PYTHONPATH=scripts PYTHONDONTWRITEBYTECODE=1 python3 - <<'PY'
+          import capturar_biki_daemon as b
+          nombres, clase, capacidades = b.cargar_metadata()
+          filas, _, _ = b.obtener_snapshot(nombres, clase, capacidades)
+          if not filas:
+              raise SystemExit("El feed no devolvió estaciones")
+          b.rotar_si_cambia_dia(filas[0][5][:10])
+          b.guardar_snapshot(filas)
+          print(f"{len(filas)} estaciones, {sum(f[2] for f in filas)} mecánicas, "
+                f"{sum(f[3] for f in filas)} eléctricas")
+          PY
+            git add --sparse data/historico.csv data/archivo
+            # Índice a partir de todos los archivos del repositorio
+            git ls-files data/archivo | sed -n 's#^data/archivo/\(historico_.*\.csv\)$#\1#p' | sort > data/archivo/indice.txt
+            git add --sparse data/archivo/indice.txt
+            git commit -q -m "Capturas BIKI $(TZ=Europe/Madrid date '+%Y-%m-%d %H:%M')"
+            if git push -q origin HEAD:main; then exit 0; fi
+            echo "Hubo otra subida a la vez; repito la captura"
+            git fetch -q --depth 1 origin main
+            git reset -q --hard FETCH_HEAD
+          done
+          exit 1
