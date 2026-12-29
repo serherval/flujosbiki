@@ -1,417 +1,105 @@
 station_id,nombre,mecanicas,electricas,capacidad,timestamp
-2,001 Fuente Dorada,2,2,27,2026-12-28 00:12:34
-3,002 Plaza Madrid,6,0,25,2026-12-28 00:12:34
-4,003 Estación de Tren,7,8,27,2026-12-28 00:12:34
-5,004 Plaza Circular,20,6,27,2026-12-28 00:12:34
-6,005 Plaza Trinidad,16,0,27,2026-12-28 00:12:34
-7,006 Plaza Santa Cruz,3,0,15,2026-12-28 00:12:34
-8,007 Plaza Poniente,8,0,47,2026-12-28 00:12:34
-9,008 Paseo Filipinos,5,7,27,2026-12-28 00:12:34
-10,009 Plaza Zorrilla,5,3,26,2026-12-28 00:12:34
-11,010 Cadenas de San Gregorio,6,2,15,2026-12-28 00:12:34
-12,011 Facultad Medicina,11,2,23,2026-12-28 00:12:34
-13,012 Teatro Cervantes,14,1,26,2026-12-28 00:12:34
-14,013 CASA DEL ESTUDIANTE- CLÍNICO,10,0,23,2026-12-28 00:12:34
-15,014 Plaza de San Miguel,5,0,19,2026-12-28 00:12:34
-16,015 Plaza de la Libertad,3,7,27,2026-12-28 00:12:34
-17,016 Plaza Caño Argales,11,4,27,2026-12-28 00:12:34
-18,017 PLAZA DE SAN JUAN,5,2,23,2026-12-28 00:12:34
-19,018 Duque de la Victoria,3,0,19,2026-12-28 00:12:34
-20,019 Angustias,4,0,15,2026-12-28 00:12:34
-21,020 MARÍA DE MOLINA,1,1,23,2026-12-28 00:12:34
-22,101 Fuente El Sol,5,3,15,2026-12-28 00:12:34
-23,102 Calle del Abedul,6,6,15,2026-12-28 00:12:34
-24,103 Calle Jupiter,4,0,15,2026-12-28 00:12:34
-25,201 CENTRO CÍVICO ESGUEVA,7,3,23,2026-12-28 00:12:34
-26,202 Campus Miguel Delibes,5,7,23,2026-12-28 00:12:34
-27,203 Plaza Ribera de Castilla,5,3,19,2026-12-28 00:12:34
-28,204 COLEGIO ENTRE RÍOS,11,5,23,2026-12-28 00:12:34
-29,205 HOSPITAL RONDILLA,4,1,19,2026-12-28 00:12:34
-30,206 Calle del Portillo de Balboa #1,5,3,19,2026-12-28 00:12:34
-31,207 Av. Santander 16,0,3,11,2026-12-28 00:12:34
-32,208 Facultad Ciencias Económicas,4,5,19,2026-12-28 00:12:34
-33,209 Paseo del Cauce,3,2,19,2026-12-28 00:12:34
-34,210 Plaza de los Vadillos,5,5,26,2026-12-28 00:12:34
-35,301 Centro Cívico Zona Este,5,8,15,2026-12-28 00:12:34
-36,302 Plaza Mayo,2,2,11,2026-12-28 00:12:34
-37,303 Calle de la Golondrina,6,4,19,2026-12-28 00:12:34
-38,304 Calle de la Cigüeña,2,3,11,2026-12-28 00:12:34
-39,305 Calle del Cometa,10,2,23,2026-12-28 00:12:34
-40,306 Centro Cívico Pilarica,6,4,11,2026-12-28 00:12:34
-41,401 Avenida Segovia,17,4,27,2026-12-28 00:12:34
-42,402 Calle Arca Real,4,5,19,2026-12-28 00:12:34
-43,403 Paseo Arco de Ladrillo,5,6,19,2026-12-28 00:12:34
-44,404 Calle de Andalucía,8,3,19,2026-12-28 00:12:34
-45,405 Plaza Gutiérrez Semprún,2,1,19,2026-12-28 00:12:34
-46,406 Paseo de Juan Carlos I,12,5,23,2026-12-28 00:12:34
-47,407 Calle General Shelly,7,5,23,2026-12-28 00:12:34
-48,408 Calle de Embajadores,2,4,19,2026-12-28 00:12:34
-49,501 Ctra. Segovia - UEMC,9,3,23,2026-12-28 00:12:34
-50,502 Calle de Peñalara,1,3,11,2026-12-28 00:12:34
-51,503 Calle de Daniel del Olmo González,3,2,11,2026-12-28 00:12:34
-52,504 Calle Bronce,2,3,11,2026-12-28 00:12:34
-53,505 Calle Plata,2,1,11,2026-12-28 00:12:34
-54,506 Calle del Aluminio,3,2,11,2026-12-28 00:12:34
-55,507 Calle Cromo,2,2,11,2026-12-28 00:12:34
-56,508 Calle Cobalto,2,5,11,2026-12-28 00:12:34
-57,"601 Paseo Zorrilla, 328",0,2,23,2026-12-28 00:12:34
-58,602 Casa de la India,9,0,23,2026-12-28 00:12:34
-59,"603 Paseo Zorrilla, 132",8,2,19,2026-12-28 00:12:34
-60,604 Espacio Joven Sur Valladolid,13,5,19,2026-12-28 00:12:34
-61,605 Polideportivo Ponce de León,12,0,23,2026-12-28 00:12:34
-62,606 Calle Vives,6,4,15,2026-12-28 00:12:34
-63,607 Calle Joaquín María Jalón,5,0,19,2026-12-28 00:12:34
-64,608 Calle Doctor Moreno,2,8,19,2026-12-28 00:12:34
-65,609 Plaza de Toros ,6,0,23,2026-12-28 00:12:34
-66,701 CDO Covaresa,4,0,21,2026-12-28 00:12:34
-67,702 Calle Atenas,1,7,15,2026-12-28 00:12:34
-68,703 Calle José Velicia,3,4,15,2026-12-28 00:12:34
-69,704 Calle de la Alcaparra,3,3,15,2026-12-28 00:12:34
-70,705 Calle Ignacio Serrano,7,8,19,2026-12-28 00:12:34
-71,706 Calle Antonio Machado,10,1,19,2026-12-28 00:12:34
-72,707 Agencia de Innovación,10,0,19,2026-12-28 00:12:34
-73,708 Calle de Villafrades de Campos,9,2,18,2026-12-28 00:12:34
-74,709 Calle Ribera del Carrión,3,2,15,2026-12-28 00:12:34
-75,710 Calle Santiago Alba,4,4,15,2026-12-28 00:12:34
-76,801 Centro Cívico Casa Cuna,10,6,23,2026-12-28 00:12:34
-77,802 Plaza Marcos Fernandez,3,10,23,2026-12-28 00:12:34
-78,803 Calle Prof. Adolfo Miaja de la Muela,4,1,19,2026-12-28 00:12:34
-79,804 Calle José Garrote Tebar,13,2,19,2026-12-28 00:12:34
-80,805 Calle Federico Landrove Moiño,1,2,15,2026-12-28 00:12:34
-81,806 Calle Manuel Azaña ,1,2,19,2026-12-28 00:12:34
-82,807 Calle de Hernando de Acuña,1,0,19,2026-12-28 00:12:34
-83,808 Calle de Manuel Silvela,11,0,19,2026-12-28 00:12:34
-84,809 Calle de Mariano de los Cobos,6,1,19,2026-12-28 00:12:34
-85,810 Piscina Municipal Parquesol,3,6,19,2026-12-28 00:12:34
-86,901 Plaza del Milenio,6,0,19,2026-12-28 00:12:34
-87,902 Feria de Valladolid,7,4,19,2026-12-28 00:12:34
-88,903 Plaza Juan Pablo II,12,0,19,2026-12-28 00:12:34
-89,904 Complejo Deportivo Los Cerros,4,5,23,2026-12-28 00:12:34
-90,905 Centro Municipal José Luis Mosquera,7,0,19,2026-12-28 00:12:34
-91,906 Calle Arado,11,2,19,2026-12-28 00:12:34
-92,907 Calle de Rigoberto Cortejoso,4,7,19,2026-12-28 00:12:34
-93,"908 Calle Joaquín Velasco Martín, 17",3,3,19,2026-12-28 00:12:34
-94,909 Calle Monasterio de Sto Domingo de Silos,10,1,19,2026-12-28 00:12:34
-95,910 Calle de las Mieses,3,0,15,2026-12-28 00:12:34
-96,"911 Calle Joaquín Velasco Martín, 1",5,2,19,2026-12-28 00:12:34
-97,1001 La Overuela,2,4,11,2026-12-28 00:12:34
-98,1002 Puente Duero,1,7,11,2026-12-28 00:12:34
-105,104 Michelín,2,3,11,2026-12-28 00:12:34
-106,1005 Santovenia Centro Civico,3,4,11,2026-12-28 00:12:34
-107,1006 Santovenia Calle Fuentona,2,1,11,2026-12-28 00:12:34
-109,1004 La Cistérniga Cañada Real,2,1,11,2026-12-28 00:12:34
-110,1003 La Cistérniga San Cristóbal,1,1,11,2026-12-28 00:12:34
-111,510 Hospital Río Hortega,14,9,26,2026-12-28 00:12:34
-112,509 Barrio Arcas Reales,3,3,11,2026-12-28 00:12:34
-2,001 Fuente Dorada,3,2,27,2026-12-28 03:52:56
-3,002 Plaza Madrid,4,1,25,2026-12-28 03:52:56
-4,003 Estación de Tren,7,3,27,2026-12-28 03:52:56
-5,004 Plaza Circular,16,3,27,2026-12-28 03:52:56
-6,005 Plaza Trinidad,16,1,27,2026-12-28 03:52:56
-7,006 Plaza Santa Cruz,3,0,15,2026-12-28 03:52:56
-8,007 Plaza Poniente,7,4,47,2026-12-28 03:52:56
-9,008 Paseo Filipinos,5,1,27,2026-12-28 03:52:56
-10,009 Plaza Zorrilla,3,0,26,2026-12-28 03:52:56
-11,010 Cadenas de San Gregorio,6,3,15,2026-12-28 03:52:56
-12,011 Facultad Medicina,11,2,23,2026-12-28 03:52:56
-13,012 Teatro Cervantes,14,0,26,2026-12-28 03:52:56
-14,013 CASA DEL ESTUDIANTE- CLÍNICO,10,2,23,2026-12-28 03:52:56
-15,014 Plaza de San Miguel,4,0,19,2026-12-28 03:52:56
-16,015 Plaza de la Libertad,6,1,27,2026-12-28 03:52:56
-17,016 Plaza Caño Argales,13,4,27,2026-12-28 03:52:56
-18,017 PLAZA DE SAN JUAN,5,2,23,2026-12-28 03:52:56
-19,018 Duque de la Victoria,3,0,19,2026-12-28 03:52:56
-20,019 Angustias,4,2,15,2026-12-28 03:52:56
-21,020 MARÍA DE MOLINA,4,2,23,2026-12-28 03:52:56
-22,101 Fuente El Sol,5,3,15,2026-12-28 03:52:56
-23,102 Calle del Abedul,7,1,15,2026-12-28 03:52:56
-24,103 Calle Jupiter,3,0,15,2026-12-28 03:52:56
-25,201 CENTRO CÍVICO ESGUEVA,9,0,23,2026-12-28 03:52:56
-26,202 Campus Miguel Delibes,5,7,23,2026-12-28 03:52:56
-27,203 Plaza Ribera de Castilla,5,1,19,2026-12-28 03:52:56
-28,204 COLEGIO ENTRE RÍOS,8,2,23,2026-12-28 03:52:56
-29,205 HOSPITAL RONDILLA,4,4,19,2026-12-28 03:52:56
-30,206 Calle del Portillo de Balboa #1,2,4,19,2026-12-28 03:52:56
-31,207 Av. Santander 16,1,4,11,2026-12-28 03:52:56
-32,208 Facultad Ciencias Económicas,4,8,19,2026-12-28 03:52:56
-33,209 Paseo del Cauce,2,6,19,2026-12-28 03:52:56
-34,210 Plaza de los Vadillos,4,6,26,2026-12-28 03:52:56
-35,301 Centro Cívico Zona Este,5,7,15,2026-12-28 03:52:56
-36,302 Plaza Mayo,2,3,11,2026-12-28 03:52:56
-37,303 Calle de la Golondrina,7,9,19,2026-12-28 03:52:56
-38,304 Calle de la Cigüeña,3,5,11,2026-12-28 03:52:56
-39,305 Calle del Cometa,10,3,23,2026-12-28 03:52:56
-40,306 Centro Cívico Pilarica,1,5,11,2026-12-28 03:52:56
-41,401 Avenida Segovia,17,2,27,2026-12-28 03:52:56
-42,402 Calle Arca Real,5,6,19,2026-12-28 03:52:56
-43,403 Paseo Arco de Ladrillo,5,5,19,2026-12-28 03:52:56
-44,404 Calle de Andalucía,10,7,19,2026-12-28 03:52:56
-45,405 Plaza Gutiérrez Semprún,2,5,19,2026-12-28 03:52:56
-46,406 Paseo de Juan Carlos I,12,3,23,2026-12-28 03:52:56
-47,407 Calle General Shelly,7,5,23,2026-12-28 03:52:56
-48,408 Calle de Embajadores,2,3,19,2026-12-28 03:52:56
-49,501 Ctra. Segovia - UEMC,9,4,23,2026-12-28 03:52:56
-50,502 Calle de Peñalara,1,3,11,2026-12-28 03:52:56
-51,503 Calle de Daniel del Olmo González,3,2,11,2026-12-28 03:52:56
-52,504 Calle Bronce,2,3,11,2026-12-28 03:52:56
-53,505 Calle Plata,2,3,11,2026-12-28 03:52:56
-54,506 Calle del Aluminio,3,2,11,2026-12-28 03:52:56
-55,507 Calle Cromo,2,2,11,2026-12-28 03:52:56
-56,508 Calle Cobalto,2,5,11,2026-12-28 03:52:56
-57,"601 Paseo Zorrilla, 328",4,2,23,2026-12-28 03:52:56
-58,602 Casa de la India,9,0,23,2026-12-28 03:52:56
-59,"603 Paseo Zorrilla, 132",8,7,19,2026-12-28 03:52:56
-60,604 Espacio Joven Sur Valladolid,11,2,19,2026-12-28 03:52:56
-61,605 Polideportivo Ponce de León,13,0,23,2026-12-28 03:52:56
-62,606 Calle Vives,7,5,15,2026-12-28 03:52:56
-63,607 Calle Joaquín María Jalón,4,0,19,2026-12-28 03:52:56
-64,608 Calle Doctor Moreno,2,9,19,2026-12-28 03:52:56
-65,609 Plaza de Toros ,7,1,23,2026-12-28 03:52:56
-66,701 CDO Covaresa,4,0,21,2026-12-28 03:52:56
-67,702 Calle Atenas,1,7,15,2026-12-28 03:52:56
-68,703 Calle José Velicia,4,5,15,2026-12-28 03:52:56
-69,704 Calle de la Alcaparra,4,3,15,2026-12-28 03:52:56
-70,705 Calle Ignacio Serrano,7,8,19,2026-12-28 03:52:56
-71,706 Calle Antonio Machado,10,1,19,2026-12-28 03:52:56
-72,707 Agencia de Innovación,10,1,19,2026-12-28 03:52:56
-73,708 Calle de Villafrades de Campos,9,3,18,2026-12-28 03:52:56
-74,709 Calle Ribera del Carrión,2,1,15,2026-12-28 03:52:56
-75,710 Calle Santiago Alba,4,5,15,2026-12-28 03:52:56
-76,801 Centro Cívico Casa Cuna,10,6,23,2026-12-28 03:52:56
-77,802 Plaza Marcos Fernandez,1,6,23,2026-12-28 03:52:56
-78,803 Calle Prof. Adolfo Miaja de la Muela,4,2,19,2026-12-28 03:52:56
-79,804 Calle José Garrote Tebar,13,2,19,2026-12-28 03:52:56
-80,805 Calle Federico Landrove Moiño,1,2,15,2026-12-28 03:52:56
-81,806 Calle Manuel Azaña ,1,8,19,2026-12-28 03:52:56
-82,807 Calle de Hernando de Acuña,1,0,19,2026-12-28 03:52:56
-83,808 Calle de Manuel Silvela,11,1,19,2026-12-28 03:52:56
-84,809 Calle de Mariano de los Cobos,7,1,19,2026-12-28 03:52:56
-85,810 Piscina Municipal Parquesol,3,3,19,2026-12-28 03:52:56
-86,901 Plaza del Milenio,10,2,19,2026-12-28 03:52:56
-87,902 Feria de Valladolid,7,3,19,2026-12-28 03:52:56
-88,903 Plaza Juan Pablo II,12,2,19,2026-12-28 03:52:56
-89,904 Complejo Deportivo Los Cerros,5,5,23,2026-12-28 03:52:56
-90,905 Centro Municipal José Luis Mosquera,7,1,19,2026-12-28 03:52:56
-91,906 Calle Arado,11,3,19,2026-12-28 03:52:56
-92,907 Calle de Rigoberto Cortejoso,4,7,19,2026-12-28 03:52:56
-93,"908 Calle Joaquín Velasco Martín, 17",4,5,19,2026-12-28 03:52:56
-94,909 Calle Monasterio de Sto Domingo de Silos,10,0,19,2026-12-28 03:52:56
-95,910 Calle de las Mieses,3,0,15,2026-12-28 03:52:56
-96,"911 Calle Joaquín Velasco Martín, 1",5,2,19,2026-12-28 03:52:56
-97,1001 La Overuela,2,4,11,2026-12-28 03:52:56
-98,1002 Puente Duero,1,7,11,2026-12-28 03:52:56
-105,104 Michelín,2,3,11,2026-12-28 03:52:56
-106,1005 Santovenia Centro Civico,3,5,11,2026-12-28 03:52:56
-107,1006 Santovenia Calle Fuentona,2,1,11,2026-12-28 03:52:56
-109,1004 La Cistérniga Cañada Real,2,1,11,2026-12-28 03:52:56
-110,1003 La Cistérniga San Cristóbal,3,3,11,2026-12-28 03:52:56
-111,510 Hospital Río Hortega,14,9,26,2026-12-28 03:52:56
-112,509 Barrio Arcas Reales,3,3,11,2026-12-28 03:52:56
-2,001 Fuente Dorada,4,6,27,2026-12-28 11:46:37
-3,002 Plaza Madrid,3,2,25,2026-12-28 11:46:37
-4,003 Estación de Tren,5,3,27,2026-12-28 11:46:37
-5,004 Plaza Circular,14,0,27,2026-12-28 11:46:37
-6,005 Plaza Trinidad,7,0,27,2026-12-28 11:46:37
-7,006 Plaza Santa Cruz,5,1,15,2026-12-28 11:46:37
-8,007 Plaza Poniente,11,3,47,2026-12-28 11:46:37
-9,008 Paseo Filipinos,9,6,27,2026-12-28 11:46:37
-10,009 Plaza Zorrilla,7,6,26,2026-12-28 11:46:37
-11,010 Cadenas de San Gregorio,8,0,15,2026-12-28 11:46:37
-12,011 Facultad Medicina,9,0,23,2026-12-28 11:46:37
-13,012 Teatro Cervantes,15,4,27,2026-12-28 11:46:37
-14,013 CASA DEL ESTUDIANTE- CLÍNICO,9,0,23,2026-12-28 11:46:37
-15,014 Plaza de San Miguel,8,1,19,2026-12-28 11:46:37
-16,015 Plaza de la Libertad,11,3,27,2026-12-28 11:46:37
-17,016 Plaza Caño Argales,12,1,27,2026-12-28 11:46:37
-18,017 PLAZA DE SAN JUAN,7,2,23,2026-12-28 11:46:37
-19,018 Duque de la Victoria,3,2,19,2026-12-28 11:46:37
-20,019 Angustias,6,2,15,2026-12-28 11:46:37
-21,020 MARÍA DE MOLINA,6,9,23,2026-12-28 11:46:37
-22,101 Fuente El Sol,5,2,15,2026-12-28 11:46:37
-23,102 Calle del Abedul,6,2,15,2026-12-28 11:46:37
-24,103 Calle Jupiter,1,3,15,2026-12-28 11:46:37
-25,201 CENTRO CÍVICO ESGUEVA,6,1,23,2026-12-28 11:46:37
-26,202 Campus Miguel Delibes,5,9,23,2026-12-28 11:46:37
-27,203 Plaza Ribera de Castilla,7,1,19,2026-12-28 11:46:37
-28,204 COLEGIO ENTRE RÍOS,9,2,23,2026-12-28 11:46:37
-29,205 HOSPITAL RONDILLA,4,2,19,2026-12-28 11:46:37
-30,206 Calle del Portillo de Balboa #1,1,2,19,2026-12-28 11:46:37
-31,207 Av. Santander 16,3,4,11,2026-12-28 11:46:37
-32,208 Facultad Ciencias Económicas,3,6,19,2026-12-28 11:46:37
-33,209 Paseo del Cauce,1,4,19,2026-12-28 11:46:37
-34,210 Plaza de los Vadillos,2,3,26,2026-12-28 11:46:37
-35,301 Centro Cívico Zona Este,2,5,15,2026-12-28 11:46:37
-36,302 Plaza Mayo,2,4,11,2026-12-28 11:46:37
-37,303 Calle de la Golondrina,7,1,19,2026-12-28 11:46:37
-38,304 Calle de la Cigüeña,3,1,11,2026-12-28 11:46:37
-39,305 Calle del Cometa,7,3,23,2026-12-28 11:46:37
-40,306 Centro Cívico Pilarica,6,1,11,2026-12-28 11:46:37
-41,401 Avenida Segovia,10,3,27,2026-12-28 11:46:37
-42,402 Calle Arca Real,4,1,19,2026-12-28 11:46:37
-43,403 Paseo Arco de Ladrillo,5,5,19,2026-12-28 11:46:37
-44,404 Calle de Andalucía,7,0,19,2026-12-28 11:46:37
-45,405 Plaza Gutiérrez Semprún,6,4,19,2026-12-28 11:46:37
-46,406 Paseo de Juan Carlos I,9,1,23,2026-12-28 11:46:37
-47,407 Calle General Shelly,5,2,23,2026-12-28 11:46:37
-48,408 Calle de Embajadores,8,5,19,2026-12-28 11:46:37
-49,501 Ctra. Segovia - UEMC,9,4,23,2026-12-28 11:46:37
-50,502 Calle de Peñalara,1,0,11,2026-12-28 11:46:37
-51,503 Calle de Daniel del Olmo González,3,5,11,2026-12-28 11:46:37
-52,504 Calle Bronce,0,7,11,2026-12-28 11:46:37
-53,505 Calle Plata,3,4,11,2026-12-28 11:46:37
-54,506 Calle del Aluminio,3,3,11,2026-12-28 11:46:37
-55,507 Calle Cromo,2,2,11,2026-12-28 11:46:37
-56,508 Calle Cobalto,2,5,11,2026-12-28 11:46:37
-57,"601 Paseo Zorrilla, 328",5,4,23,2026-12-28 11:46:37
-58,602 Casa de la India,8,5,23,2026-12-28 11:46:37
-59,"603 Paseo Zorrilla, 132",6,3,19,2026-12-28 11:46:37
-60,604 Espacio Joven Sur Valladolid,7,3,19,2026-12-28 11:46:37
-61,605 Polideportivo Ponce de León,4,3,23,2026-12-28 11:46:37
-62,606 Calle Vives,7,4,15,2026-12-28 11:46:37
-63,607 Calle Joaquín María Jalón,7,0,19,2026-12-28 11:46:37
-64,608 Calle Doctor Moreno,5,7,19,2026-12-28 11:46:37
-65,609 Plaza de Toros ,11,4,23,2026-12-28 11:46:37
-66,701 CDO Covaresa,4,0,21,2026-12-28 11:46:37
-67,702 Calle Atenas,1,8,15,2026-12-28 11:46:37
-68,703 Calle José Velicia,4,5,15,2026-12-28 11:46:37
-69,704 Calle de la Alcaparra,4,2,15,2026-12-28 11:46:37
-70,705 Calle Ignacio Serrano,7,9,19,2026-12-28 11:46:37
-71,706 Calle Antonio Machado,5,4,19,2026-12-28 11:46:37
-72,707 Agencia de Innovación,9,1,19,2026-12-28 11:46:37
-73,708 Calle de Villafrades de Campos,9,3,18,2026-12-28 11:46:37
-74,709 Calle Ribera del Carrión,2,1,15,2026-12-28 11:46:37
-75,710 Calle Santiago Alba,4,3,15,2026-12-28 11:46:37
-76,801 Centro Cívico Casa Cuna,10,4,23,2026-12-28 11:46:37
-77,802 Plaza Marcos Fernandez,1,2,23,2026-12-28 11:46:37
-78,803 Calle Prof. Adolfo Miaja de la Muela,2,1,19,2026-12-28 11:46:37
-79,804 Calle José Garrote Tebar,12,1,19,2026-12-28 11:46:37
-80,805 Calle Federico Landrove Moiño,3,3,15,2026-12-28 11:46:37
-81,806 Calle Manuel Azaña ,1,7,19,2026-12-28 11:46:37
-82,807 Calle de Hernando de Acuña,3,2,19,2026-12-28 11:46:37
-83,808 Calle de Manuel Silvela,11,1,19,2026-12-28 11:46:37
-84,809 Calle de Mariano de los Cobos,7,0,19,2026-12-28 11:46:37
-85,810 Piscina Municipal Parquesol,2,6,19,2026-12-28 11:46:37
-86,901 Plaza del Milenio,10,5,19,2026-12-28 11:46:37
-87,902 Feria de Valladolid,7,4,19,2026-12-28 11:46:37
-88,903 Plaza Juan Pablo II,10,0,19,2026-12-28 11:46:37
-89,904 Complejo Deportivo Los Cerros,5,1,23,2026-12-28 11:46:37
-90,905 Centro Municipal José Luis Mosquera,7,0,19,2026-12-28 11:46:37
-91,906 Calle Arado,10,0,19,2026-12-28 11:46:37
-92,907 Calle de Rigoberto Cortejoso,4,2,19,2026-12-28 11:46:37
-93,"908 Calle Joaquín Velasco Martín, 17",3,0,19,2026-12-28 11:46:37
-94,909 Calle Monasterio de Sto Domingo de Silos,10,0,19,2026-12-28 11:46:37
-95,910 Calle de las Mieses,4,1,15,2026-12-28 11:46:37
-96,"911 Calle Joaquín Velasco Martín, 1",5,2,19,2026-12-28 11:46:37
-97,1001 La Overuela,2,4,11,2026-12-28 11:46:37
-98,1002 Puente Duero,1,7,11,2026-12-28 11:46:37
-105,104 Michelín,2,5,11,2026-12-28 11:46:37
-106,1005 Santovenia Centro Civico,3,7,11,2026-12-28 11:46:37
-107,1006 Santovenia Calle Fuentona,2,1,11,2026-12-28 11:46:37
-109,1004 La Cistérniga Cañada Real,2,2,11,2026-12-28 11:46:37
-110,1003 La Cistérniga San Cristóbal,3,2,11,2026-12-28 11:46:37
-111,510 Hospital Río Hortega,12,7,27,2026-12-28 11:46:37
-112,509 Barrio Arcas Reales,2,5,11,2026-12-28 11:46:37
-2,001 Fuente Dorada,10,7,27,2026-12-28 22:13:25
-3,002 Plaza Madrid,1,0,25,2026-12-28 22:13:25
-4,003 Estación de Tren,1,1,27,2026-12-28 22:13:25
-5,004 Plaza Circular,13,4,27,2026-12-28 22:13:25
-6,005 Plaza Trinidad,11,1,27,2026-12-28 22:13:25
-7,006 Plaza Santa Cruz,2,3,15,2026-12-28 22:13:25
-8,007 Plaza Poniente,13,14,47,2026-12-28 22:13:25
-9,008 Paseo Filipinos,12,0,27,2026-12-28 22:13:25
-10,009 Plaza Zorrilla,5,11,27,2026-12-28 22:13:25
-11,010 Cadenas de San Gregorio,9,0,15,2026-12-28 22:13:25
-12,011 Facultad Medicina,12,2,23,2026-12-28 22:13:25
-13,012 Teatro Cervantes,15,0,27,2026-12-28 22:13:25
-14,013 CASA DEL ESTUDIANTE- CLÍNICO,6,5,23,2026-12-28 22:13:25
-15,014 Plaza de San Miguel,7,3,19,2026-12-28 22:13:25
-16,015 Plaza de la Libertad,13,9,27,2026-12-28 22:13:25
-17,016 Plaza Caño Argales,8,3,27,2026-12-28 22:13:25
-18,017 PLAZA DE SAN JUAN,6,3,23,2026-12-28 22:13:25
-19,018 Duque de la Victoria,7,8,19,2026-12-28 22:13:25
-20,019 Angustias,6,0,15,2026-12-28 22:13:25
-21,020 MARÍA DE MOLINA,6,0,23,2026-12-28 22:13:25
-22,101 Fuente El Sol,4,3,15,2026-12-28 22:13:25
-23,102 Calle del Abedul,5,0,15,2026-12-28 22:13:25
-24,103 Calle Jupiter,2,0,15,2026-12-28 22:13:25
-25,201 CENTRO CÍVICO ESGUEVA,8,1,23,2026-12-28 22:13:25
-26,202 Campus Miguel Delibes,6,11,23,2026-12-28 22:13:25
-27,203 Plaza Ribera de Castilla,6,1,19,2026-12-28 22:13:25
-28,204 COLEGIO ENTRE RÍOS,5,3,23,2026-12-28 22:13:25
-29,205 HOSPITAL RONDILLA,4,2,19,2026-12-28 22:13:25
-30,206 Calle del Portillo de Balboa #1,3,0,19,2026-12-28 22:13:25
-31,207 Av. Santander 16,2,1,11,2026-12-28 22:13:25
-32,208 Facultad Ciencias Económicas,4,2,19,2026-12-28 22:13:25
-33,209 Paseo del Cauce,5,2,19,2026-12-28 22:13:25
-34,210 Plaza de los Vadillos,5,8,27,2026-12-28 22:13:25
-35,301 Centro Cívico Zona Este,4,4,15,2026-12-28 22:13:25
-36,302 Plaza Mayo,2,3,11,2026-12-28 22:13:25
-37,303 Calle de la Golondrina,3,2,19,2026-12-28 22:13:25
-38,304 Calle de la Cigüeña,2,3,11,2026-12-28 22:13:25
-39,305 Calle del Cometa,10,7,23,2026-12-28 22:13:25
-40,306 Centro Cívico Pilarica,4,6,11,2026-12-28 22:13:25
-41,401 Avenida Segovia,7,14,27,2026-12-28 22:13:25
-42,402 Calle Arca Real,3,1,19,2026-12-28 22:13:25
-43,403 Paseo Arco de Ladrillo,6,9,19,2026-12-28 22:13:25
-44,404 Calle de Andalucía,13,1,19,2026-12-28 22:13:25
-45,405 Plaza Gutiérrez Semprún,2,3,19,2026-12-28 22:13:25
-46,406 Paseo de Juan Carlos I,9,2,23,2026-12-28 22:13:25
-47,407 Calle General Shelly,6,7,23,2026-12-28 22:13:25
-48,408 Calle de Embajadores,8,4,19,2026-12-28 22:13:25
-49,501 Ctra. Segovia - UEMC,8,5,23,2026-12-28 22:13:25
-50,502 Calle de Peñalara,1,1,11,2026-12-28 22:13:25
-51,503 Calle de Daniel del Olmo González,2,1,11,2026-12-28 22:13:25
-52,504 Calle Bronce,0,1,11,2026-12-28 22:13:25
-53,505 Calle Plata,4,3,11,2026-12-28 22:13:25
-54,506 Calle del Aluminio,3,2,11,2026-12-28 22:13:25
-55,507 Calle Cromo,1,1,11,2026-12-28 22:13:25
-56,508 Calle Cobalto,4,4,11,2026-12-28 22:13:25
-57,"601 Paseo Zorrilla, 328",8,9,23,2026-12-28 22:13:25
-58,602 Casa de la India,5,2,23,2026-12-28 22:13:25
-59,"603 Paseo Zorrilla, 132",5,1,19,2026-12-28 22:13:25
-60,604 Espacio Joven Sur Valladolid,2,0,19,2026-12-28 22:13:25
-61,605 Polideportivo Ponce de León,4,3,23,2026-12-28 22:13:25
-62,606 Calle Vives,7,1,15,2026-12-28 22:13:25
-63,607 Calle Joaquín María Jalón,8,1,19,2026-12-28 22:13:25
-64,608 Calle Doctor Moreno,5,5,19,2026-12-28 22:13:25
-65,609 Plaza de Toros ,13,6,22,2026-12-28 22:13:25
-66,701 CDO Covaresa,6,6,21,2026-12-28 22:13:25
-67,702 Calle Atenas,4,2,15,2026-12-28 22:13:25
-68,703 Calle José Velicia,5,0,15,2026-12-28 22:13:25
-69,704 Calle de la Alcaparra,3,3,15,2026-12-28 22:13:25
-70,705 Calle Ignacio Serrano,9,8,19,2026-12-28 22:13:25
-71,706 Calle Antonio Machado,5,4,19,2026-12-28 22:13:25
-72,707 Agencia de Innovación,5,3,19,2026-12-28 22:13:25
-73,708 Calle de Villafrades de Campos,8,1,18,2026-12-28 22:13:25
-74,709 Calle Ribera del Carrión,2,0,15,2026-12-28 22:13:25
-75,710 Calle Santiago Alba,6,2,15,2026-12-28 22:13:25
-76,801 Centro Cívico Casa Cuna,11,3,23,2026-12-28 22:13:25
-77,802 Plaza Marcos Fernandez,2,4,23,2026-12-28 22:13:25
-78,803 Calle Prof. Adolfo Miaja de la Muela,4,5,19,2026-12-28 22:13:25
-79,804 Calle José Garrote Tebar,12,2,19,2026-12-28 22:13:25
-80,805 Calle Federico Landrove Moiño,2,2,15,2026-12-28 22:13:25
-81,806 Calle Manuel Azaña ,1,2,19,2026-12-28 22:13:25
-82,807 Calle de Hernando de Acuña,2,0,19,2026-12-28 22:13:25
-83,808 Calle de Manuel Silvela,7,3,19,2026-12-28 22:13:25
-84,809 Calle de Mariano de los Cobos,12,0,19,2026-12-28 22:13:25
-85,810 Piscina Municipal Parquesol,0,2,19,2026-12-28 22:13:25
-86,901 Plaza del Milenio,12,0,19,2026-12-28 22:13:25
-87,902 Feria de Valladolid,10,5,19,2026-12-28 22:13:25
-88,903 Plaza Juan Pablo II,5,0,19,2026-12-28 22:13:25
-89,904 Complejo Deportivo Los Cerros,2,0,23,2026-12-28 22:13:25
-90,905 Centro Municipal José Luis Mosquera,5,0,19,2026-12-28 22:13:25
-91,906 Calle Arado,13,1,19,2026-12-28 22:13:25
-92,907 Calle de Rigoberto Cortejoso,2,0,19,2026-12-28 22:13:25
-93,"908 Calle Joaquín Velasco Martín, 17",9,0,19,2026-12-28 22:13:25
-94,909 Calle Monasterio de Sto Domingo de Silos,5,0,19,2026-12-28 22:13:25
-95,910 Calle de las Mieses,0,0,15,2026-12-28 22:13:25
-96,"911 Calle Joaquín Velasco Martín, 1",7,1,19,2026-12-28 22:13:25
-97,1001 La Overuela,2,4,11,2026-12-28 22:13:25
-98,1002 Puente Duero,1,4,11,2026-12-28 22:13:25
-105,104 Michelín,2,3,11,2026-12-28 22:13:25
-106,1005 Santovenia Centro Civico,2,7,11,2026-12-28 22:13:25
-107,1006 Santovenia Calle Fuentona,3,4,11,2026-12-28 22:13:25
-109,1004 La Cistérniga Cañada Real,2,2,11,2026-12-28 22:13:25
-110,1003 La Cistérniga San Cristóbal,3,5,11,2026-12-28 22:13:25
-111,510 Hospital Río Hortega,12,5,27,2026-12-28 22:13:25
-112,509 Barrio Arcas Reales,2,2,11,2026-12-28 22:13:25
+2,001 Fuente Dorada,6,0,27,2026-12-29 04:44:55
+3,002 Plaza Madrid,4,4,25,2026-12-29 04:44:55
+4,003 Estación de Tren,4,4,27,2026-12-29 04:44:55
+5,004 Plaza Circular,13,7,27,2026-12-29 04:44:55
+6,005 Plaza Trinidad,10,1,27,2026-12-29 04:44:55
+7,006 Plaza Santa Cruz,1,0,15,2026-12-29 04:44:55
+8,007 Plaza Poniente,7,0,47,2026-12-29 04:44:55
+9,008 Paseo Filipinos,9,0,27,2026-12-29 04:44:55
+10,009 Plaza Zorrilla,5,4,27,2026-12-29 04:44:55
+11,010 Cadenas de San Gregorio,7,1,15,2026-12-29 04:44:55
+12,011 Facultad Medicina,13,1,23,2026-12-29 04:44:55
+13,012 Teatro Cervantes,14,0,27,2026-12-29 04:44:55
+14,013 CASA DEL ESTUDIANTE- CLÍNICO,7,0,23,2026-12-29 04:44:55
+15,014 Plaza de San Miguel,6,0,19,2026-12-29 04:44:55
+16,015 Plaza de la Libertad,8,0,27,2026-12-29 04:44:55
+17,016 Plaza Caño Argales,10,1,27,2026-12-29 04:44:55
+18,017 PLAZA DE SAN JUAN,4,10,23,2026-12-29 04:44:55
+19,018 Duque de la Victoria,5,1,19,2026-12-29 04:44:55
+20,019 Angustias,5,0,15,2026-12-29 04:44:55
+21,020 MARÍA DE MOLINA,3,2,23,2026-12-29 04:44:55
+22,101 Fuente El Sol,6,1,15,2026-12-29 04:44:55
+23,102 Calle del Abedul,8,2,15,2026-12-29 04:44:55
+24,103 Calle Jupiter,4,2,15,2026-12-29 04:44:55
+25,201 CENTRO CÍVICO ESGUEVA,8,3,23,2026-12-29 04:44:55
+26,202 Campus Miguel Delibes,8,7,23,2026-12-29 04:44:55
+27,203 Plaza Ribera de Castilla,3,0,19,2026-12-29 04:44:55
+28,204 COLEGIO ENTRE RÍOS,10,0,23,2026-12-29 04:44:55
+29,205 HOSPITAL RONDILLA,4,2,19,2026-12-29 04:44:55
+30,206 Calle del Portillo de Balboa #1,1,2,19,2026-12-29 04:44:55
+31,207 Av. Santander 16,2,0,11,2026-12-29 04:44:55
+32,208 Facultad Ciencias Económicas,5,3,19,2026-12-29 04:44:55
+33,209 Paseo del Cauce,5,10,19,2026-12-29 04:44:55
+34,210 Plaza de los Vadillos,6,8,27,2026-12-29 04:44:55
+35,301 Centro Cívico Zona Este,3,6,15,2026-12-29 04:44:55
+36,302 Plaza Mayo,2,4,11,2026-12-29 04:44:55
+37,303 Calle de la Golondrina,3,7,19,2026-12-29 04:44:55
+38,304 Calle de la Cigüeña,3,5,11,2026-12-29 04:44:55
+39,305 Calle del Cometa,8,9,23,2026-12-29 04:44:55
+40,306 Centro Cívico Pilarica,1,7,11,2026-12-29 04:44:55
+41,401 Avenida Segovia,9,13,27,2026-12-29 04:44:55
+42,402 Calle Arca Real,3,5,19,2026-12-29 04:44:55
+43,403 Paseo Arco de Ladrillo,5,2,19,2026-12-29 04:44:55
+44,404 Calle de Andalucía,12,0,19,2026-12-29 04:44:55
+45,405 Plaza Gutiérrez Semprún,3,0,19,2026-12-29 04:44:55
+46,406 Paseo de Juan Carlos I,11,0,23,2026-12-29 04:44:55
+47,407 Calle General Shelly,3,13,23,2026-12-29 04:44:55
+48,408 Calle de Embajadores,9,7,19,2026-12-29 04:44:55
+49,501 Ctra. Segovia - UEMC,9,5,23,2026-12-29 04:44:55
+50,502 Calle de Peñalara,1,6,11,2026-12-29 04:44:55
+51,503 Calle de Daniel del Olmo González,2,2,11,2026-12-29 04:44:55
+52,504 Calle Bronce,1,1,11,2026-12-29 04:44:55
+53,505 Calle Plata,4,4,11,2026-12-29 04:44:55
+54,506 Calle del Aluminio,3,1,11,2026-12-29 04:44:55
+55,507 Calle Cromo,3,4,11,2026-12-29 04:44:55
+56,508 Calle Cobalto,4,3,11,2026-12-29 04:44:55
+57,"601 Paseo Zorrilla, 328",4,1,23,2026-12-29 04:44:55
+58,602 Casa de la India,4,3,23,2026-12-29 04:44:55
+59,"603 Paseo Zorrilla, 132",8,0,19,2026-12-29 04:44:55
+60,604 Espacio Joven Sur Valladolid,6,1,19,2026-12-29 04:44:55
+61,605 Polideportivo Ponce de León,6,2,23,2026-12-29 04:44:55
+62,606 Calle Vives,7,5,15,2026-12-29 04:44:55
+63,607 Calle Joaquín María Jalón,8,1,19,2026-12-29 04:44:55
+64,608 Calle Doctor Moreno,5,4,19,2026-12-29 04:44:55
+65,609 Plaza de Toros ,14,2,22,2026-12-29 04:44:55
+66,701 CDO Covaresa,8,2,21,2026-12-29 04:44:55
+67,702 Calle Atenas,4,2,15,2026-12-29 04:44:55
+68,703 Calle José Velicia,4,6,15,2026-12-29 04:44:55
+69,704 Calle de la Alcaparra,4,1,15,2026-12-29 04:44:55
+70,705 Calle Ignacio Serrano,6,6,19,2026-12-29 04:44:55
+71,706 Calle Antonio Machado,6,7,19,2026-12-29 04:44:55
+72,707 Agencia de Innovación,5,3,19,2026-12-29 04:44:55
+73,708 Calle de Villafrades de Campos,8,4,18,2026-12-29 04:44:55
+74,709 Calle Ribera del Carrión,2,1,15,2026-12-29 04:44:55
+75,710 Calle Santiago Alba,6,2,15,2026-12-29 04:44:55
+76,801 Centro Cívico Casa Cuna,11,5,23,2026-12-29 04:44:55
+77,802 Plaza Marcos Fernandez,2,9,23,2026-12-29 04:44:55
+78,803 Calle Prof. Adolfo Miaja de la Muela,5,4,19,2026-12-29 04:44:55
+79,804 Calle José Garrote Tebar,12,4,19,2026-12-29 04:44:55
+80,805 Calle Federico Landrove Moiño,2,2,15,2026-12-29 04:44:55
+81,806 Calle Manuel Azaña ,1,6,19,2026-12-29 04:44:55
+82,807 Calle de Hernando de Acuña,2,5,19,2026-12-29 04:44:55
+83,808 Calle de Manuel Silvela,8,1,19,2026-12-29 04:44:55
+84,809 Calle de Mariano de los Cobos,13,0,19,2026-12-29 04:44:55
+85,810 Piscina Municipal Parquesol,2,2,19,2026-12-29 04:44:55
+86,901 Plaza del Milenio,12,0,19,2026-12-29 04:44:55
+87,902 Feria de Valladolid,11,2,19,2026-12-29 04:44:55
+88,903 Plaza Juan Pablo II,7,2,19,2026-12-29 04:44:55
+89,904 Complejo Deportivo Los Cerros,3,3,23,2026-12-29 04:44:55
+90,905 Centro Municipal José Luis Mosquera,2,1,19,2026-12-29 04:44:55
+91,906 Calle Arado,13,4,19,2026-12-29 04:44:55
+92,907 Calle de Rigoberto Cortejoso,2,0,19,2026-12-29 04:44:55
+93,"908 Calle Joaquín Velasco Martín, 17",8,3,19,2026-12-29 04:44:55
+94,909 Calle Monasterio de Sto Domingo de Silos,4,1,19,2026-12-29 04:44:55
+95,910 Calle de las Mieses,2,1,15,2026-12-29 04:44:55
+96,"911 Calle Joaquín Velasco Martín, 1",8,0,19,2026-12-29 04:44:55
+97,1001 La Overuela,3,6,11,2026-12-29 04:44:55
+98,1002 Puente Duero,1,4,11,2026-12-29 04:44:55
+105,104 Michelín,2,3,11,2026-12-29 04:44:55
+106,1005 Santovenia Centro Civico,2,2,11,2026-12-29 04:44:55
+107,1006 Santovenia Calle Fuentona,3,5,11,2026-12-29 04:44:55
+109,1004 La Cistérniga Cañada Real,2,4,11,2026-12-29 04:44:55
+110,1003 La Cistérniga San Cristóbal,3,5,11,2026-12-29 04:44:55
+111,510 Hospital Río Hortega,12,7,27,2026-12-29 04:44:55
+112,509 Barrio Arcas Reales,2,4,11,2026-12-29 04:44:55
